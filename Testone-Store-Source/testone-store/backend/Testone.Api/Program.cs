@@ -74,7 +74,11 @@ app.MapPost("/api/orders", async (CreateOrderRequest req, ClaimsPrincipal princi
     return Results.Ok(new { orderId=order.Id, total=order.TotalAmount, status=order.Status, message="Order created. Payment is not yet captured." });
 }).RequireAuthorization();
 
-app.Run("http://localhost:5080");
+app.MapGet("/", () => "Testone API is running");
+app.MapGet("/health", () => Results.Ok(new { status = "Healthy" }));
+
+var port = Environment.GetEnvironmentVariable("PORT") ?? "10000";
+app.Run($"http://0.0.0.0:{port}");
 
 static string MakeToken(StoreUser user, IConfiguration config, string key) {
     var claims = new[] { new Claim(ClaimTypes.NameIdentifier,user.Id.ToString()), new Claim(ClaimTypes.Email,user.Email), new Claim(ClaimTypes.Name,user.FullName) };
