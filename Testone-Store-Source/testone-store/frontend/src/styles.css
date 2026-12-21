@@ -1,2 +1,57 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 :root{font-family:'DM Sans',sans-serif;color:#17211c;background:#f7f8f4;font-synthesis:none}*{box-sizing:border-box}body{margin:0}header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fff;border-bottom:1px solid #e7eae4;position:sticky;top:0;z-index:4}.logo{font:700 25px 'Space Grotesk';letter-spacing:2px;color:#17211c;text-decoration:none}.logo span{color:#80a94b}nav{display:flex;gap:32px}nav a{color:#526057;text-decoration:none;font-size:14px}.cart,.buy button{border:0;background:#17211c;color:#fff;padding:12px 20px;border-radius:3px;cursor:pointer}.hero{background:#e9efe3;min-height:520px;padding:70px 10%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;overflow:hidden}.eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;color:#66833e}.hero h1,.section-head h2,.why h2,.contact h2{font:600 clamp(42px,5vw,68px)/1.05 'Space Grotesk';letter-spacing:-2px;margin:18px 0}.hero h1 em{color:#6f9149;font-style:normal}.sub{max-width:440px;color:#58645b;line-height:1.7;margin-bottom:30px}.primary{display:inline-block;background:#77994d;color:#fff;text-decoration:none;border:0;padding:15px 23px;font-weight:700;cursor:pointer}.hero-art{height:360px;position:relative;display:grid;place-items:center}.orb{width:300px;height:300px;border-radius:50%;background:#d0ddc2;position:absolute}.pack{z-index:1;width:190px;height:275px;background:linear-gradient(135deg,#26372c,#101a14);border-radius:10px 10px 22px 22px;box-shadow:20px 25px 40px #65735b66;color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(7deg);border-top:15px solid #35483a}.pack small{letter-spacing:3px;color:#b9d29b}.pack b{font:700 31px/1 'Space Grotesk';text-align:center;margin:28px 0}.pack span{font-size:8px;letter-spacing:2px}.shop{padding:85px 9%}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:35px}.section-head h2,.why h2,.contact h2{font-size:42px;margin-bottom:0}.section-head>p{color:#69746c}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.product{background:#fff;padding:14px 14px 22px}.product-image{height:250px;background:#f0f2ed;position:relative;display:grid;place-items:center;overflow:hidden}.product-image img{width:100%;height:100%;object-fit:cover}.product-image span{position:absolute;top:12px;left:12px;background:#fff;padding:7px 10px;font:700 10px 'Space Grotesk';letter-spacing:1px}.brand{font-size:10px;letter-spacing:1.5px;color:#78964e;margin:20px 0 7px}.product h3{font:600 19px 'Space Grotesk';margin:0}.desc{font-size:13px;color:#788078;line-height:1.5;min-height:40px}.buy{display:flex;justify-content:space-between;align-items:center;margin-top:20px}.buy strong{font-size:20px}.buy button:disabled{opacity:.5}.why{background:#17251c;color:#fff;text-align:center;padding:75px 20%;}.why .eyebrow{color:#a9c78a}.why p:last-child{color:#c4cec5;line-height:1.7;max-width:650px;margin:20px auto}.contact{padding:65px 10%;display:flex;justify-content:space-between;align-items:center}.contact h2{font-size:38px}.contact p:not(.eyebrow){color:#69746c}footer{background:#101a14;color:#dce4d9;padding:25px 8%;display:flex;justify-content:space-between;font-size:12px}.overlay{position:fixed;inset:0;background:#0008;z-index:8;display:flex;justify-content:flex-end}.drawer{background:#fff;width:min(440px,100%);height:100%;padding:35px;overflow:auto}.close{float:right;border:0;background:none;font-size:20px;cursor:pointer}.cartline{display:grid;grid-template-columns:1fr auto;gap:8px;padding:15px 0;border-bottom:1px solid #eee}.cartline button{grid-column:1/-1;justify-self:start;border:0;background:none;color:#78964e;cursor:pointer}.auth{display:grid;gap:12px;margin-top:25px}.auth input{padding:13px;border:1px solid #dce1d9}.auth a{color:#648642;cursor:pointer;font-size:13px}.checkout{padding:13px;border:1px solid #78964e;background:#fff;color:#45652b;cursor:pointer}.auth small{color:#647064}.notice{color:#a34b32}@media(max-width:700px){header{padding:0 5%;height:65px}nav{display:none}.hero{grid-template-columns:1fr;padding:55px 8%;text-align:center}.sub{margin-left:auto;margin-right:auto}.hero-art{height:290px}.orb{width:240px;height:240px}.pack{transform:scale(.85) rotate(5deg)}.shop{padding:60px 6%}.section-head{display:block}.products{grid-template-columns:1fr}.product-image{height:280px}.why{padding:60px 8%}.contact{padding:55px 8%;display:block}.contact .primary{margin-top:15px}footer{display:grid;gap:10px}}
+
+/* Testone performance palette: charcoal, electric orange, warm neutrals. */
+:root{
+  --ink:#16191f;
+  --accent:#ff681f;
+  --accent-dark:#b53b08;
+  --paper:#fffaf5;
+  --muted:#51545d;
+  color:var(--ink);
+  background:var(--paper);
+}
+header{background:#fff;border-bottom-color:#f2e4d8}
+.logo{color:var(--ink)}
+.logo span{color:var(--accent-dark)}
+nav a{color:#42454d}
+nav a:hover{color:var(--accent-dark)}
+.cart,.buy button{background:var(--ink);color:#fff}
+.cart:hover,.buy button:not(:disabled):hover{background:#353a44}
+.hero{
+  background:radial-gradient(ellipse at 77% 46%,#3c2922 0%,#20232b 46%,#16191f 100%);
+  color:#fff;
+}
+.hero .eyebrow{color:#ffac79}
+.hero h1 em{color:#ff8144}
+.hero .sub{color:#e0e1e6}
+.primary{background:var(--accent);color:#17191f}
+.primary:hover{background:#ff8a50}
+.orb{
+  background:radial-gradient(circle at 34% 32%,#ffad6f 0%,#ff681f 60%,#c33f10 100%);
+  box-shadow:0 0 75px #ff681f35;
+}
+.pack{
+  background:linear-gradient(135deg,#353944,#111319 75%);
+  border-top-color:#343944;
+  box-shadow:20px 25px 40px #0008;
+}
+.pack small{color:#ff965c}
+.eyebrow,.brand{color:var(--accent-dark)}
+.shop{background:var(--paper)}
+.section-head>p,.desc,.contact p:not(.eyebrow){color:var(--muted)}
+.product{background:#fff;border:1px solid #f1e3d8}
+.product-image{background:#f6ede4}
+.product-image span{color:var(--ink)}
+.buy strong{color:var(--ink)}
+.why{background:#242830;color:#fff}
+.why .eyebrow{color:#ffac79}
+.why p:last-child{color:#e0e1e6}
+.contact{background:#fff3e8}
+footer{background:var(--ink);color:#e0e1e6}
+.cartline button,.auth a{color:var(--accent-dark)}
+.auth input{border-color:#d5d3d1}
+.checkout{border-color:var(--accent-dark);color:var(--accent-dark)}
+.checkout:not(:disabled):hover{background:#fff0e4}
+.auth small{color:var(--muted)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d84c0d;outline-offset:3px}
